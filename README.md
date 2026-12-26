@@ -41,6 +41,26 @@ to install into a different prefix’s `bin` directory. Run
 `./install-macos.sh --help` for options. The first build may need network access
 to download dependencies.
 
+### Install on Windows
+
+Install Rust 1.85 or newer and Visual Studio C++ Build Tools with the Windows
+SDK. From PowerShell in the project directory, run
+
+```powershell
+.\install-windows.ps1
+adapack --help
+```
+
+The installer builds `adapack.exe` and installs it to
+`%LOCALAPPDATA%\Adapack\bin`. It adds that directory to your user PATH and
+the current PowerShell process's PATH. Other open terminals may need to be
+restarted. Administrator access is not required for the default location.
+
+Use `.\install-windows.ps1 -Prefix C:\Tools\Adapack` to choose a different
+prefix, or `-NoPath` to leave PATH unchanged. Run
+`.\install-windows.ps1 -Help` for options. The first build may need network
+access to download dependencies.
+
 ### Build manually
 
 ```bash
