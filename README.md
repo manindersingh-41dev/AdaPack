@@ -9,6 +9,40 @@ checksummed ACP stream. Zstandard is the default codec.
 
 Rust 1.85 or newer and Cargo are required.
 
+### Install on Linux
+
+From the project directory, run
+
+```bash
+./install.sh
+```
+
+The script builds the release executable and installs it to `~/.local/bin`.
+It prints a PATH command if that directory is not already on your PATH.
+To add it to your Bash or Zsh configuration automatically, run
+`./install.sh --modify-path`. Use `./install.sh --prefix /path/to/prefix`
+to install to a different `bin` directory. The installer requires Rust,
+Cargo, Make, and a working system linker. Run `./install.sh --help` for options.
+
+### Install on macOS
+
+Install Rust 1.85 or newer and Apple’s command-line tools first. If the tools
+are missing, run `xcode-select --install` and complete the installation.
+Then, from the project directory, run
+
+```bash
+./install-macos.sh
+```
+
+The script builds a release executable for the current Mac and installs it to
+`~/.local/bin`. Use `./install-macos.sh --modify-path` to add the directory
+to your Zsh or Bash startup file, or `./install-macos.sh --prefix /path/to/prefix`
+to install into a different prefix’s `bin` directory. Run
+`./install-macos.sh --help` for options. The first build may need network access
+to download dependencies.
+
+### Build manually
+
 ```bash
 make build
 make test
