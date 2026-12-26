@@ -1,0 +1,14 @@
+[package]
+name = "adaptive-compression"
+version = "0.3.0"
+edition = "2021"
+rust-version = "1.85"
+publish = false
+
+[dependencies]
+serde = { version = "=1.0.228", features = ["derive"] }
+rayon = "=1.11.0"
+flate2 = "=1.1.5"
+zstd = "=0.13.3"
+bzip2 = "=0.6.1"
+sha2 = "=0.10.9"

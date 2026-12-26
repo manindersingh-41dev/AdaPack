@@ -1,0 +1,52 @@
+# Previous single-file compression project
+/test_single_file/
+
+# Local snapshots and benchmark outputs
+/snapshots/
+/benchmarks/results/
+/ReportFile/
+/.benchmark-*/
+/.archive-test-*/
+
+# Generated archives
+*.apak
+*.acp
+*.tar.zst
+*.tar.gz
+
+# Rust build outputs and local Cargo cache
+target/
+.cargo-home/
+*.profraw
+*.profdata
+coverage/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Local environment files and credentials
+.env
+.env.*
+!.env.example
+!.env.template
+/.aws/
+/.codex/
+/.agents/
+
+# Editor, operating system and log files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
